@@ -71,7 +71,7 @@ services:
       - ./wordpress/html:/var/www/html
 
   mariadb:
-    image: mariadb:12.3.3
+    image: mariadb:12.3.4
     environment:
       MARIADB_AUTO_UPGRADE: 1
       MYSQL_ROOT_PASSWORD: "${SITE_MYSQL_ROOT_PASSWORD}"
