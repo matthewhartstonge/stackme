@@ -57,7 +57,7 @@ services:
     # to the docker file.
     #build:
     #  context: ../docker/php/8.5
-    image: matthewhartstonge/stackme:8.5.13
+    image: matthewhartstonge/stackme:8.5.14
     networks:
       - mysql
       - php
